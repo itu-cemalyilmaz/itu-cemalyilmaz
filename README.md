@@ -2,11 +2,12 @@
 
 # 👋 Hi, I'm Cemal Yılmaz
 
-### Senior Computer Engineering Student @ Istanbul Technical University (ITU)
-**Cross-Platform Mobile (Flutter) • Agentic AI & Local RAG • Full-Stack Web & Backend • Linux, Networking & Cloud**
+### Computer Engineering Graduate @ Istanbul Technical University (ITU)
+**Flutter & Clean Architecture • Local LLM / RAG & Agentic AI • Unity 6 (C# / URP) • Java Spring Boot & Cloud Systems**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-cemalyilmaz.dev-0F766E?style=for-the-badge)](https://cemalyilmaz.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-itu--cemalyilmaz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/itu-cemalyilmaz)
-[![Email](https://img.shields.io/badge/Email-yilmazcem21%40itu.edu.tr-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yilmazcem21@itu.edu.tr)
+[![Email](https://img.shields.io/badge/Email-cemal%40cemalyilmaz.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cemal@cemalyilmaz.dev)
 [![GitHub](https://img.shields.io/badge/GitHub-itu--cemalyilmaz-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/itu-cemalyilmaz)
 [![Location](https://img.shields.io/badge/Istanbul%2C_T%C3%BCrkiye-1E293B?style=for-the-badge&logo=googlemaps&logoColor=38BDF8)](#)
 
@@ -16,12 +17,12 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Education:** Senior **B.Sc. in Computer Engineering** student at **Istanbul Technical University (ITU)** *(2021 – Jan 2027)* — active member of **ITU ACM**, **IEEE ITU (Computer Society)**, **ITU AI Club**, and **ITU Chess Club**.
+- 🎓 **Education:** **B.Sc. in Computer Engineering** graduate from **Istanbul Technical University (ITU)** *(Sep 2021 – Dec 2026)* — active member of **ITU Artificial Intelligence Club**, **ITU ACM Student Chapter**, **IEEE ITU (Computer Society)**, and **ITU Chess Club**.
 - 💼 **Experience:**
-  - **Software Engineering Intern @ VBT Yazılım A.Ş.** *(Jun 2026 – Aug 2026)* — Contributed to end-to-end software & mobile development following **OOP** principles, relational **SQL** database operations, and collaborative debugging/maintenance.
-  - **Software Engineering Intern @ Imona Technologies A.Ş.** *(Jun 2025 – Aug 2025)* — Built cross-platform **Flutter & Dart** mobile features for iOS & Android, integrating **AI-driven capabilities** and **gamification** mechanics.
-- 🏅 **Certification:** **Oracle Certified Foundations Associate — Agentic AI** *(2026)*.
-- 🚀 **Engineering Focus:** Building privacy-first cross-platform mobile apps, autonomous multi-agent & local RAG systems, full-stack web applications, and reliable cloud/networked backends.
+  - **Software Engineering Intern @ VBT Yazılım A.Ş.** *(Jun 2026 – Aug 2026, Hybrid)* — Developed modular **OOP / SOLID** application & mobile components, authored relational **SQL** queries & schema validations, and collaborated on peer code reviews and root-cause debugging.
+  - **Software Engineering Intern @ Imona Technologies A.Ş.** *(Jun 2025 – Aug 2025)* — Built cross-platform iOS & Android **Flutter** features integrating REST APIs, **AI-assisted user flows**, and **gamification** modules across sprint QA cycles.
+- 🏅 **Certification:** **Oracle Certified Foundations Associate — Agentic AI** *(Nov 2026 – Nov 2028)*.
+- 🚀 **Engineering Focus:** Shipping deterministic, offline-first mobile apps (**Clean Architecture**, **Isolates**, **CI/CD**), local **LLM / RAG** & multi-agent pipelines, **Unity 6 / URP** gameplay systems, and containerized **Java / Python** backends.
 
 ---
 
@@ -38,70 +39,72 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 📱 Mobile, Web & Game Development
+### 📱 Mobile, Web & Game Engineering
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Unity 6](https://img.shields.io/badge/Unity_6_(URP)-100000?style=for-the-badge&logo=unity&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### 🤖 AI, LLMs & Data Systems
+### 🤖 AI, Retrieval & On-Device Processing
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama_(Llama_3.2)-111827?style=for-the-badge&logo=ollama&logoColor=white)
 ![Agentic AI & RAG](https://img.shields.io/badge/Agentic_AI_%26_RAG-6366F1?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
-![Google ML Kit](https://img.shields.io/badge/Google_ML_Kit_(OCR)-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB_(HNSW)-FF6F00?style=for-the-badge)
+![FTS5 & BM25](https://img.shields.io/badge/FTS5_%26_BM25-0EA5E9?style=for-the-badge)
+![Google ML Kit](https://img.shields.io/badge/Google_ML_Kit_(2D_OCR)-4285F4?style=for-the-badge&logo=google&logoColor=white)
 
-### 🗄️ Databases, Systems, DevOps & Tooling
+### 🗄️ Architecture, Storage, CI/CD & Systems
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions_CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive_NoSQL-FFCA28?style=for-the-badge&logo=dart&logoColor=black)
-![Riverpod](https://img.shields.io/badge/Riverpod-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven_%26_JaCoCo-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite_(WAL)-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Hive CE](https://img.shields.io/badge/Hive_CE_(NoSQL)-FFCA28?style=for-the-badge&logo=dart&logoColor=black)
+![Riverpod](https://img.shields.io/badge/Riverpod_%26_GoRouter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Maven](https://img.shields.io/badge/JUnit_%2F_Maven_%2F_JaCoCo-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 🔥 Featured & Selected Projects
+## 🔥 Featured & Active Projects
 
-### 🤖 AI, Search Systems & Cross-Platform Mobile
+### 📌 Pinned Flagship Repositories
 
-| Project | Purpose & My Engineering Contribution | Technologies |
+| Project | Engineering Architecture, Purpose & Verified Metrics | Technologies |
 | :--- | :--- | :--- |
-| **[Medicine-Reminder-app](https://github.com/itu-cemalyilmaz/Medicine-Reminder-app)** | Built end-to-end to improve medication adherence while keeping health data strictly on-device. Engineered **SQLite** dose scheduling, interactive snooze/take notifications, pill stock alerts, a **Google Gemini AI** drug-interaction safety assistant, and a live **OpenStreetMap** nearby/on-duty pharmacy finder. | `Flutter` `Dart` `SQLite` `Gemini AI` `OpenStreetMap` |
-| **[Local-Wikipedia-RAG-Assistant](https://github.com/itu-cemalyilmaz/Local-Wikipedia-RAG-Assistant)** | Designed to provide grounded, hallucination-free ChatGPT-style Q&A completely offline without external APIs. Implemented Wikipedia ingestion, overlapping text chunking, keyword-based query routing, semantic vector search in **ChromaDB** (`mxbai-embed-large`), and local inference via **Ollama** (`llama3.2`). | `Python` `Ollama` `ChromaDB` `RAG` `Local LLMs` |
-| **[multi-agent-search-engine](https://github.com/itu-cemalyilmaz/multi-agent-search-engine)** | Architected via a collaborative multi-agent AI workflow to crawl and index web pages at scale without memory exhaustion. Developed two-layer `asyncio` backpressure (`Queue` & `Semaphore`), concurrent **SQLite WAL** storage, and custom **BM25** full-text ranking over **FTS5**. | `Python` `Asyncio` `SQLite FTS5` `BM25` `Agentic AI` |
-| **[crawler-search-engine-](https://github.com/itu-cemalyilmaz/crawler-search-engine-)** | Created to demonstrate core distributed systems concepts in concurrent web crawling and instant keyword retrieval. Built mutex-safe multi-threaded workers, adjustable hit-rate & queue backpressure, letter-sharded filesystem indexing, **Flask** REST APIs, and a live monitoring web dashboard. | `Python` `Flask` `Multi-threading` `JavaScript` |
-| **[receipt_keeper](https://github.com/itu-cemalyilmaz/receipt_keeper)** | Developed to digitize paper receipts and prevent missed warranty deadlines. Integrated on-device **Google ML Kit** OCR text recognition, reactive **Riverpod** state management, declarative routing (`go_router`), local **Hive** NoSQL persistence, and scheduled warranty expiry notifications. | `Flutter` `Dart` `Riverpod` `Hive` `ML Kit OCR` |
-| **[offline_gezi_rehberi](https://github.com/itu-cemalyilmaz/offline_gezi_rehberi)** | Built as an offline-first city travel companion enabling tourists to explore attractions without mobile data. Implemented interactive map rendering (`flutter_map` & `latlong2`), local **SQLite** (`sqflite`) point-of-interest storage, and multi-language localization. | `Flutter` `Dart` `SQLite` `Flutter Map` |
+| **[receipt_keeper](https://github.com/itu-cemalyilmaz/receipt_keeper)** *(v2.1.0 • CI/CD & APK Releases)* | Offline-first receipt, e-Archive PDF & warranty vault structured in **Clean Architecture** (pure Dart domain decoupled from **Hive CE** v3, **Riverpod**, **GoRouter**). Engineered an isolate-offloaded **2D spatial OCR** pipeline (**Google ML Kit**) scoring **100% macro F1 on 42 receipts (`~0.30 ms` warm parse)**, in-app scan crop/enhance editor, A4 warranty PDF export, **AES-256-GCM / SHA-256** verified ZIP backups, **72 automated tests (93.7% core coverage)**, 4 ADRs, and **GitHub Actions CI/CD**. | `Flutter 3.35+` `Dart` `Riverpod` `Hive CE` `ML Kit OCR` `AES-256-GCM` `GitHub Actions` |
+| **[Medicine-Reminder-app](https://github.com/itu-cemalyilmaz/Medicine-Reminder-app)** | Privacy-first cross-platform medication adherence app built with **5-table SQLite v4 migrations**, structured JSON **Google Gemini AI** inference + local rule-based drug-interaction safety checks (`SafetyService` unit tests), interactive scheduled notifications, pill stock alerts, EN/TR Material 3 UI, and an **OpenStreetMap** on-duty pharmacy locator using isolate JSON parsing & Haversine sorting. | `Flutter` `Dart` `SQLite v4` `Gemini AI` `OpenStreetMap` `Isolates` |
+| **[Local-Wikipedia-RAG-Assistant](https://github.com/itu-cemalyilmaz/Local-Wikipedia-RAG-Assistant)** *(WikiRAG)* | Fully offline Retrieval-Augmented Generation Q&A pipeline indexing **40 Wikipedia articles** in 1500-char chunks (300-char overlap) with deterministic entity query routing, **ChromaDB HNSW** cosine similarity search (`mxbai-embed-large`), and grounded **Ollama (`llama3.2:3b`)** chat in **Streamlit** — zero external API calls. | `Python` `Ollama` `ChromaDB` `Streamlit` `RAG` `Local LLMs` |
+| **[multi-agent-search-engine](https://github.com/itu-cemalyilmaz/multi-agent-search-engine)** | Zero-dependency native Python async web crawler and search engine built via a **6-agent workflow**. Features bounded `asyncio.Queue(1000)` & `Semaphore(10)` backpressure, live concurrent search during indexing via **SQLite WAL** & trigger-synced **FTS5 BM25** ranking, resumable frontiers, and **31 automated tests**. | `Python` `Asyncio` `SQLite WAL/FTS5` `BM25` `Agentic AI` |
+| **[VertigoDemo_WheelOfFortune-2026-08-27_18-24-37](https://github.com/itu-cemalyilmaz/VertigoDemo_WheelOfFortune-2026-08-27_18-24-37)** *(Wheel of Fortune)* | Cross-platform (Android APK & Windows) zone-progression reward game engineered in **Unity** with an event-driven **C#** state machine & **SOLID** principles. Includes **ScriptableObject** wheel tiers (Bronze, Silver, Gold), **DOTween** spin physics & shake, **SpriteAtlas** & **RaycastTarget** draw-call optimization, and multi-aspect Canvas (`20:9`, `16:9`, `4:3`). | `Unity` `C#` `DOTween` `ScriptableObjects` `ShaderLab` `OOP & SOLID` |
+| **[BLG475E-LLM-Project](https://github.com/itu-cemalyilmaz/BLG475E-LLM-Project)** *(LLM Software Testing Pipeline)* | Semi-agentic software quality & testing pipeline evaluating LLM-generated Java code across **30 HumanEval-Java prompts**. Built automated black-box **Maven** test pipelines and measured/improved white-box branch coverage via **JUnit** and **JaCoCo**. | `Java` `JUnit` `Maven` `JaCoCo` `LLM Testing` |
 
-### 🌐 Full-Stack Web, Software Quality & Game Engineering
+### 🚀 Additional Active Game, Full-Stack & Systems Projects
 
-| Project | Purpose & My Engineering Contribution | Technologies |
+| Project | Engineering Architecture, Purpose & Contribution | Technologies |
 | :--- | :--- | :--- |
-| **Bag & Go — Self-Checkout Web App** *(Team Project)* | Cashier-less in-store self-checkout platform allowing shoppers to verify identity, scan items via QR codes, and pay with a prepaid balance. Served as **Business Analyst & Front-End Developer**, building typed **React + TypeScript** UI flows, **QR scanner** integration, digital receipts, and **Django DRF** API connections. | `React` `TypeScript` `Vite` `Django DRF` `Docker` `QR Scanner` |
-| **[hypertrophy-app (HyperForge)](https://github.com/itu-cemalyilmaz/hypertrophy-app)** *(Private)* | Full-stack biomechanics-based training & 24-week mesocycle periodization platform. Engineered a **Spring Boot** REST backend with persistent **H2** storage, PIN-protected admin CRUD & JSON backup/restore, and a 12-language **React + Vite** progressive overload analytics dashboard. | `Java` `Spring Boot` `React` `Vite` `H2` `Docker` |
-| **[BLG475E-LLM-Project](https://github.com/adab44/BLG475E-LLM-Project)** *(Software Quality & Testing)* | Semi-agentic software testing pipeline evaluating LLM-generated solutions on HumanEval benchmarks. Contributed to automated test generation, systematic black-box test design, **Maven** verification pipelines, and white-box branch coverage analysis with **JaCoCo** and **JUnit**. | `Java` `JUnit` `Maven` `JaCoCo` `LLM Testing` |
-| **[Wheel of Fortune — Game Demo](https://github.com/itu-cemalyilmaz/VertigoDemo_WheelOfFortune-2026-08-27_18-24-37)** | Cross-platform (Android & Windows) zone-based risk-and-reward progression game case study. Engineered modular **C#** gameplay mechanics in **Unity** adhering to **SOLID & OOP** principles, featuring Bronze/Silver/Gold wheel tiers, risk-free Safe/Super zones, and custom shaders. | `Unity` `C#` `ShaderLab / HLSL` `OOP & SOLID` |
-| **[3D_game (Crystal Forge)](https://github.com/itu-cemalyilmaz/3D_game)** *(Private)* | 3D arcade-idle mining and factory automation game built in **Unity (URP)**. Programmed crystal harvesting, anvil ingot smelting, unlockable conveyor belts & automated carts, **NavMesh** carrier golem AI, save-state persistence, and automated PlayMode interaction tests. | `Unity 3D` `C#` `URP` `NavMesh AI` `PlayMode Tests` |
-| **[PAWEN](https://github.com/itu-cemalyilmaz/PAWEN)** *(Private)* | Bilingual (FR/EN) corporate web platform designed for a Paris-based executive security & concierge firm. Built responsive **React + Vite** layouts, **Lottie** visual animations, structured service/audit showcases, and serverless **Resend** contact API integration. | `React` `Vite` `JavaScript` `Lottie` `Resend API` |
-| **Logistics & Relocation Website** *(Private)* | Commercial logistics and home-relocation web platform built to digitize customer quote requests. Implemented multi-route **React 19** pages, interactive quote forms, service gallery, KVKK/legal compliance views, and floating WhatsApp CTA integration. | `React 19` `Vite` `React Router` `CSS3` |
-| **Corporate Showcase & Booking Website** *(Private)* | Corporate showcase and online appointment (*Rendez-Vous*) web application. Crafted glassmorphic UI components, smooth **Framer Motion** scroll-reveal transitions, client-side routing, and responsive booking flows. | `React 19` `Vite` `Framer Motion` `React Router` |
+| **[Crystal Forge — 3D Idle Miner](https://github.com/itu-cemalyilmaz/3D_game)** *(Private • Active / Demo on Request)* | **Unity 6 (`6000.5`)** & **URP 17.5** 3D arcade-idle mining and factory automation game separating pure C# domain logic from `MonoBehaviour` via Assembly Definitions. Engineered generic `ObjectPool<T>`, zero-alloc physics (`OverlapSphereNonAlloc`), **43 GPU-instanced URP materials**, smelter/conveyor backpressure, **NavMesh** Miner & Carrier Golem FSM AI, Ascension Skill Tree, save serialization, and **NUnit EditMode & PlayMode** test suites. | `Unity 6` `C#` `URP 17.5` `NavMesh AI` `ObjectPool` `NUnit Tests` |
+| **[HyperForge — Training Platform](https://github.com/itu-cemalyilmaz/hypertrophy-app)** *(Private • Demo on Request)* | Full-stack biomechanics & 24-week mesocycle periodization platform featuring a **Dockerized Java Spring Boot** REST API, persistent **H2** storage, PIN-protected admin CRUD & JSON backup/restore, and a 12-language **React + Vite** progressive overload analytics dashboard. | `Java` `Spring Boot` `React` `Vite` `H2` `Docker` |
+| **[crawler-search-engine-](https://github.com/itu-cemalyilmaz/crawler-search-engine-)** | High-throughput multi-threaded Python web crawler & real-time search engine demonstrating mutex-safe concurrency, adjustable hit-rate & queue backpressure, letter-sharded filesystem indexing (`storage/[a-z].data`), **Flask** REST APIs, and a live monitoring dashboard. | `Python` `Flask` `Multi-threading` `JavaScript` |
+| **Bag & Go — Self-Checkout Web App** *(Team Project)* | Cashier-less in-store self-checkout platform enabling identity-verified shoppers to scan products via QR codes and pay with a prepaid balance. Served as **Business Analyst & Front-End Developer**, building typed **React + TypeScript** flows, QR scanner integration, digital receipts, and **Django DRF** API connections. | `React` `TypeScript` `Vite` `Django DRF` `Docker` `QR Scanner` |
+| **[PAWEN](https://github.com/itu-cemalyilmaz/PAWEN)** *(Private)* | Bilingual (FR/EN) corporate web platform for a Paris-based executive security & concierge firm. Built responsive **React + Vite** layouts, **Lottie** animations, structured service showcases, and serverless **Resend** contact API integration. | `React` `Vite` `JavaScript` `Lottie` `Resend API` |
+| **Logistics & Relocation Website** *(Private)* | Commercial logistics and home-relocation web platform digitizing customer quote requests. Implemented multi-route **React 19** pages, interactive quote forms, service gallery, KVKK compliance views, and floating WhatsApp CTA integration. | `React 19` `Vite` `React Router` `CSS3` |
+| **Corporate Showcase & Booking Website** *(Private)* | Corporate showcase and online appointment (*Rendez-Vous*) web application crafted with glassmorphic UI components, smooth **Framer Motion** scroll-reveal transitions, client-side routing, and responsive booking flows. | `React 19` `Vite` `Framer Motion` `React Router` |
 
 ---
 
 ## 🧠 Currently Exploring & Learning
 
-- 🐧 **Linux, Computer Networking & Cloud Infrastructure:** Following a structured 13-week deep-dive into **Linux** system administration & shell scripting, **TCP/IP & networking** fundamentals, containerization, and **Cloud** architecture/deployment workflows.
-- 🤖 **Agentic AI & Multi-Agent Systems:** Designing autonomous LLM workflows, local RAG pipelines, and on-device/cloud AI features for mobile and backend applications.
-- 🧪 **LLM-Driven Software Quality & Testing:** Automated test generation, black-box validation, and white-box branch coverage analysis (`JUnit`, `Maven`, `JaCoCo`).
-- 🏗️ **Scalable Mobile & Full-Stack Architecture:** Clean Architecture & reactive state management in **Flutter**, alongside containerized full-stack services with **Spring Boot**, **Django**, and **Docker**.
+- 🐧 **Linux, Computer Networking & Cloud Infrastructure:** Following a structured 13-week deep-dive into **Linux** system administration & shell scripting, **TCP/IP & computer networking** fundamentals, containerization, and **Cloud** architecture/deployment workflows.
+- 🤖 **Agentic AI & Local RAG Systems:** Building deterministic retrieval pipelines, multi-agent orchestration, and privacy-first on-device/local LLM workflows.
+- 🎮 **Unity 6 Performance & Gameplay Architecture:** Pure C# domain/runtime separation, custom object pooling, URP GPU instancing, profiler telemetry, and automated NUnit EditMode/PlayMode testing.
+- 🏗️ **Production Mobile & Backend Engineering:** Clean Architecture, CI/CD release automation (**GitHub Actions**), automated test coverage, and containerized **Spring Boot** & **Python** services.
 
 ---
 
@@ -117,7 +120,8 @@
 
 ## 📫 Connect With Me
 
-- 📍 **Location:** Istanbul, Türkiye
-- 📧 **Email:** [yilmazcem21@itu.edu.tr](mailto:yilmazcem21@itu.edu.tr)
+- 🌐 **Portfolio:** [cemalyilmaz.dev](https://cemalyilmaz.dev)
+- 📧 **Email:** [cemal@cemalyilmaz.dev](mailto:cemal@cemalyilmaz.dev)
 - 💼 **LinkedIn:** [linkedin.com/in/itu-cemalyilmaz](https://www.linkedin.com/in/itu-cemalyilmaz)
-- 🌐 **GitHub:** [github.com/itu-cemalyilmaz](https://github.com/itu-cemalyilmaz)
+- 🐙 **GitHub:** [github.com/itu-cemalyilmaz](https://github.com/itu-cemalyilmaz)
+- 📍 **Location:** Istanbul, Türkiye
